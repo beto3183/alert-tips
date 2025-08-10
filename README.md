@@ -1,4 +1,3 @@
-# alert-tips
 <!DOCTYPE html>
 <html lang="ro">
 <head>
